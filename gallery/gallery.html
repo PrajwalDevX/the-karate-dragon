@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Junior's Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/9b204b830f.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="nav-left">
+          <img src="../assets/images/logo/high-kick.png" alt="" />
+          <p class="brand-name">
+            The <br />
+            Karate Dragon
+          </p>
+        </div>
+
+        <div class="nav-right">
+          <div class="options">
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../about_us/about_us.html">About Us</a></li>
+              <li><a href="../classes/classes.html">Classes</a></li>
+              <li><a href="#">Gallery</a></li>
+              <li><a href="../Join_us/join_us.html">Join</a></li>
+            </ul>
+          </div>
+
+          <i class="fa-solid fa-bars bars-icon" style="color: #e0b20f"></i>
+          <i class="fa-solid fa-xmark cancel-icon" style="color: #e0b20f"></i>
+        </div>
+      </nav>
+
+      <div class="img-gallery">
+        <p class="title">Meet Our Happy Juniors...</p>
+
+        <div class="img-container">
+          <div class="img-box">
+            <img src="./images/1.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/2.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/3.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/4.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/5.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/6.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/7.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/8.avif" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/9.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/10.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/11.jpeg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/12.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/13.jpg" alt="" />
+          </div>
+
+          <div class="img-box">
+            <img src="./images/14.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/15.jpeg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/16.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/17.JPG" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/18.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/19.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/20.jpeg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/21.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/22.jpeg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/23.avif" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/24.jpeg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/25.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/26.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/27.jpg" alt="" />
+          </div>
+
+          <div class="img-box">
+            <img src="./images/28.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/29.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/30.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/31.webp" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/32.jpg" alt="" />
+          </div>
+          <div class="img-box">
+            <img src="./images/33.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let barIcon = document.querySelector(".bars-icon");
+      let cancelIcon = document.querySelector(".cancel-icon");
+      let options = document.querySelector(".options");
+      let nav = document.querySelector("nav");
+
+      // Add an event listener to the bars icon
+      barIcon.addEventListener("click", () => {
+        options.style.display = "block";
+        barIcon.style.display = "none";
+        nav.style.paddingBottom = "180px";
+        cancelIcon.style.display = "block";
+      });
+
+      cancelIcon.addEventListener("click", () => {
+        options.style.display = "none";
+        barIcon.style.display = "block";
+        nav.style.paddingBottom = "0px";
+        cancelIcon.style.display = "none";
+      });
+    </script>
+  </body>
+</html>

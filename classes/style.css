@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  /* width: 100%; */
+}
+
+
+.main-container {
+  width: 100%;
+  height: 100%;
+  background-color: red;
+}
+
+
+.hero {
+  width: 100%;
+  height: 100%;
+  background-image: url(./images/bg/image.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+
+.hero-in {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.25);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.classes-txt {
+  font-size: 90px;
+  font-family: montserrat, arial;
+}
+
+
+/* Navbar  */
+
+nav {
+  width: 100%;
+  position: absolute;
+  top: 0px;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.nav-left {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.nav-left img {
+  width: 40%;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 22px;
+  display: none;
+}
+
+
+/*  */
+.nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+.options {
+  flex: 1;
+  /* background-color: lightcoral; */
+  position: relative;
+  display: none;
+
+}
+
+.options ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  /* background-color: rgba(0, 0, 0, 0.5); */
+  padding: 10px 20px;
+  position: absolute;
+  top: -25px;
+  right: 30px;
+  left: -110px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.options ul a {
+  font-size: 20px;
+  text-decoration: none;
+  padding: 6px;
+  border-radius: 10px;
+  transition: background-color 0.15s;
+  white-space: nowrap;
+}
+
+
+.options ul a:hover {
+  padding: 6px;
+  background-color: lightgreen;
+  color: black;
+}
+
+.options ul li:nth-child(5) a:hover {
+  background-color: #0169D9;
+  color: white;
+}
+
+
+.nav-right .bars-icon {
+  font-size: 30px;
+}
+
+.nav-right .cancel-icon {
+  font-size: 33px;
+  display: none;
+}
+
+
+
+/* middle */
+
+.middle {
+  width: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+}
+
+
+.middle-top {
+  font-size: 40px;
+  font-weight: 600;
+  text-align: center;
+  font-family: montserrat, 'Segoe UI';
+}
+
+.classes-cards {
+  flex: 1;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  gap: 20px;
+}
+
+.card {
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  border-radius: 10px;
+  box-shadow: 0px 0px 6px rgba(255, 255, 255, 0.66);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 10px;
+}
+
+.card-title {
+  margin-bottom: 10px;
+}
+
+.class-duration {
+  margin: 5px 0px;
+}
+
+.class-level {
+  margin: 5px 0px;
+}
+
+
+.register-btn {
+  background-color: #112f3f;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 20px;
+  border: none;
+  transition: box-shadow .16s;
+}
+
+
+.register-btn:hover {
+  box-shadow: 0px 0px 6px rgba(255, 255, 255, 0.55);
+}
+
+
+@media (min-width:800px) {
+
+  .hero {
+    background-image: url(./images/bg/landscape-classes.jpg);
+  }
+
+
+  .classes-txt {
+    font-size: 180px;
+  }
+
+  /* navbar */
+  nav {
+    position: fixed;
+    align-items: center;
+  }
+
+  /*Left side */
+  .nav-left img {
+    width: 10%;
+  }
+
+  .brand-name {
+    display: inline-block;
+  }
+
+  /* Right side */
+  .nav-right {
+    justify-content: center;
+  }
+
+  .options {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .options ul {
+    position: static;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .options ul a {
+    padding: 5px 10px;
+  }
+
+  .options ul a:hover {
+    padding: 6px 10px;
+  }
+
+  /*  Hide mobile icons  */
+  .nav-right .bars-icon,
+  .nav-right .cancel-icon {
+    display: none;
+  }
+
+  .card {
+    width: 250px;
+  }
+
+}

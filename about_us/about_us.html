@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script
+      src="https://kit.fontawesome.com/9b204b830f.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <div class="hero-in">
+          <nav>
+            <div class="nav-left">
+              <img src="../assets/images/logo/high-kick.png" alt="" />
+              <p class="brand-name">
+                The <br />
+                Karate Dragon
+              </p>
+            </div>
+
+            <div class="nav-right">
+              <div class="options">
+                <ul>
+                  <li><a href="../index.html">Home</a></li>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="../classes/classes.html">Classes</a></li>
+                  <li><a href="../gallery/gallery.html">Gallery</a></li>
+                  <li><a href="../Join_us/join_us.html">Join</a></li>
+                </ul>
+              </div>
+
+              <i class="fa-solid fa-bars bars-icon" style="color: #e0b20f"></i>
+              <i class="fa-solid fa-xmark cancel-icon" style="color: #e0b20f"></i>
+            </div>
+          </nav>
+
+          <p class="about-txt">About Us</p>
+        </div>
+      </div>
+
+      <div class="middle">
+        <div class="middle-in">
+          <div class="left">
+            <p class="title">Who We Are</p>
+            <p class="description">
+              At The Karate Dragon, we believe that true strength lies not just
+              in physical power, but in the courage to stand up for what is
+              right. Our training is designed for those who feel unheard,
+              unseen, or afraid to speak out. We guide every student to become
+              fearless—not reckless, but resilient.
+            </p>
+          </div>
+          <div class="right">
+            <img src="./images/team.png" alt="" />
+          </div>
+        </div>
+
+        <div class="middle-in">
+          <div class="left">
+            <p class="title">
+              As the Bhagavad Gita teaches us in spirit: <br />
+              “अन्याय करने वाले से भी बड़ा दोषी है अन्याय सहने वाला।.” <br />
+              (He who tolerates injustice is more guilty than the one who
+              commits it.)
+            </p>
+            <p class="description">
+              The Karate Dragon is where tradition meets transformation—building strength, focus, and confidence through modern martial arts.
+            </p>
+          </div>
+          <div class="right">
+            <img src="./images/gita-02.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="middle-in">
+          <div class="left">
+            <p class="title">🐉 Our Mission</p>
+            <p class="description">
+              At The Karate Dragon, our mission is to awaken the fearless spirit
+              within every individual. We stand for those who feel powerless,
+              afraid to speak, or unable to defend their rights. Through
+              disciplined martial arts training, we transform hesitation into
+              confidence, silence into strength, and fear into action.
+            </p>
+          </div>
+          <div class="right">
+            <img src="./images/belt.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <p class="bottom-line">“Karate Dragon By Number”</p>
+
+        <div class="bottom-container">
+          <div class="bottom-box">
+            <img src="./svg/HS_Pictograms_Global Connection.svg" alt="" />
+            <p>15 Global Cities</p>
+          </div>
+          <div class="bottom-box">
+            <img src="./svg/HS_Pictograms_Team A lignment.svg" alt="" />
+            <p>8700+ Students</p>
+          </div>
+          <div class="bottom-box">
+            <img src="./svg/HS_Pictograms_Team Connection.svg" alt="" />
+            <p>120 Certified Trainers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let barIcon = document.querySelector(".bars-icon");
+      let cancelIcon = document.querySelector(".cancel-icon");
+      let options = document.querySelector(".options");
+            let nav= document.querySelector('nav');
+
+
+      // Add an event listener to the bars icon
+      barIcon.addEventListener("click", () => {
+        options.style.display = "block";
+        barIcon.style.display = "none";
+        nav.style.paddingBottom="180px";
+        cancelIcon.style.display = "block";
+      });
+
+      cancelIcon.addEventListener("click", () => {
+        options.style.display = "none";
+        barIcon.style.display = "block";
+        nav.style.paddingBottom="0px";
+        cancelIcon.style.display = "none";
+      });
+    </script>
+  </body>
+</html>

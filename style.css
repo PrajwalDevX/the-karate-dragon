@@ -1,0 +1,548 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+
+.main-container {
+  width: 100%;
+  height: 100%;
+  background-color: red;
+}
+
+
+.hero {
+  width: 100%;
+  height: 100%;
+  background-color: lightblue;
+  background-image: url(./assets/images/bg/bruce-lee-portrait-1.png);
+  background-size: cover;
+  background-position: center;
+}
+
+
+.hero-in {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.25);
+  position: relative;
+}
+
+
+/* Navbar  */
+
+nav {
+  width: 100%;
+  position: absolute;
+  top: 0px;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.nav-left {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.nav-left img {
+  width: 40%;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 22px;
+  display: none;
+}
+
+
+/*  */
+.nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+.options {
+  flex: 1;
+  position: relative;
+  display: none;
+}
+
+.options ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  /* background-color: rgba(0, 0, 0, 0.5); */
+  padding: 10px 20px;
+  position: absolute;
+  top: -25px;
+  right: 30px;
+  left: -110px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.options ul a {
+  font-size: 20px;
+  text-decoration: none;
+  padding: 6px;
+  border-radius: 10px;
+  transition: background-color 0.15s;
+  white-space: nowrap;
+}
+
+
+.options ul a:hover {
+  color: black;
+  padding: 6px;
+  background-color: lightgreen;
+}
+
+.options ul li:nth-child(5) a:hover {
+  background-color: #0169D9;
+  color: white;
+}
+
+
+.nav-right .bars-icon {
+  font-size: 30px;
+}
+
+.nav-right .cancel-icon {
+  font-size: 33px;
+  display: none;
+}
+
+
+
+
+/* middle */
+
+.middle {
+  width: 100%;
+  padding: 40px;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.middle-in {
+  flex: 1;
+  border-radius: 10px;
+}
+
+
+.video {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  border-radius: 10px;
+}
+
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 25px;
+  text-align: center;
+}
+
+
+.description {
+  text-align: center;
+}
+
+
+
+/* middle */
+
+.middle {
+
+  width: 100%;
+  padding: 40px;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.middle-in {
+  flex: 1;
+  border-radius: 10px;
+}
+
+
+.video {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+}
+
+.video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  border-radius: 10px;
+
+}
+
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 25px;
+  text-align: center;
+}
+
+
+.description {
+  text-align: center;
+}
+
+
+
+/* bottom */
+.bottom {
+  width: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bottom-line-txt {
+  font-size: 25px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.bottom-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.bottom-in {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: rgb(52, 92, 79);
+  border-radius: 10px;
+}
+
+
+.trainer-pic-box {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  border-radius: 50%;
+}
+
+.trainer-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.trainer-info {
+  background-color: rgb(52, 92, 79);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+}
+
+.name {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.experience {
+  font-size: 20px;
+}
+
+
+/* footer */
+
+.footer {
+  width: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+
+.footer-headline {
+  font-size: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.footer-in {
+  width: 100%;
+  padding: 20px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.footer-in-1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+  order: 2;
+}
+
+.link-text,
+.contact-txt {
+  font-size: 20px;
+}
+
+.footer-in-1 ul,
+a {
+  list-style: none;
+  text-decoration: none;
+  text-align: center;
+}
+
+.footer-in-1 ul li {
+  padding: 5px 10px;
+}
+
+
+.footer-in-1:nth-child(2) {
+  order: 1;
+  justify-content: space-between;
+}
+
+.email-txt {
+  font-size: 20px;
+}
+
+
+.footer-in-1:nth-child(2) input {
+  padding: 10px 50px;
+  border: none;
+  border-radius: 8px;
+  color: black;
+}
+
+.footer-in-1:nth-child(2) input::placeholder {
+  text-align: center;
+  font-size: 16px;
+}
+
+.footer-in-1:nth-child(2) button {
+  color: black;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  transition: background-color 0.15s;
+  cursor: pointer;
+}
+
+.footer-in-1:nth-child(2) button:hover {
+  background-color: rgb(25, 43, 42);
+  color: white;
+}
+
+.footer-in-1:nth-child(3) p {
+  text-align: center;
+
+}
+
+.social-logo {
+  display: flex;
+  gap: 20px;
+  cursor: pointer;
+}
+
+.social-logo img {
+  width: 30px;
+}
+
+
+
+@media (min-width:800px) {
+
+  .hero {
+    background-image: url(./assets/images/bg/bruce-lee-landscape.png);
+  }
+
+  .hero-in {
+    background-color: rgba(0, 0, 0, 0.15);
+  }
+
+  /* navbar */
+  nav {
+    position: fixed;
+    align-items: center;
+    background-color: rgba(0, 0, 0, .5);
+  }
+
+  /*  Left side */
+  .nav-left img {
+    width: 10%;
+  }
+
+  .brand-name {
+    display: inline-block;
+  }
+
+  /* Right side  */
+  .nav-right {
+    justify-content: center;
+  }
+
+  .options {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+  }
+
+  .options ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    position: static;
+  }
+
+  .options ul a {
+    padding: 5px 10px;
+    transition: background-color 0.25s;
+  }
+
+  .options ul a:hover {
+    padding: 6px 10px;
+  }
+
+  /*  hide mobile icons  */
+  .nav-right .bars-icon,
+  .nav-right .cancel-icon {
+    display: none;
+  }
+
+  /* middle */
+  .middle {
+    flex-direction: row;
+  }
+
+  .video {
+    gap: 40px;
+  }
+
+  /* bottom */
+  .bottom {
+    gap: 20px;
+  }
+
+  .bottom-line-txt {
+    font-size: 33px;
+  }
+
+  .bottom-container {
+    flex-direction: row;
+  }
+
+
+  .bottom-in {
+    padding: 20px;
+    gap: 20px;
+  }
+
+
+  .trainer-pic-box {
+    width: 270px;
+    height: 270px;
+  }
+
+
+  /* footer */
+
+  .footer-headline {
+    font-size: 25px;
+  }
+
+  .footer-in {
+    flex-direction: row;
+  }
+
+
+  .footer-in-1 {
+    order: 1;
+  }
+
+  .footer-in-1:nth-child(2) input {
+    padding: 10px 90px;
+  }
+
+}

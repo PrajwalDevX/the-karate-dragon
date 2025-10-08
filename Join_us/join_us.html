@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Us</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script
+      src="https://kit.fontawesome.com/9b204b830f.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <div class="hero-in">
+          <nav>
+            <div class="nav-left">
+              <img src="../assets/images/logo/high-kick.png" alt="" />
+              <p class="brand-name">
+                The <br />
+                Karate Dragon
+              </p>
+            </div>
+
+            <div class="nav-right">
+              <div class="options">
+                <ul>
+                  <li><a href="../index.html">Home</a></li>
+                  <li><a href="../about_us/about_us.html">About Us</a></li>
+                  <li><a href="../classes/classes.html">Classes</a></li>
+                  <li><a href="../gallery/gallery.html">Gallery</a></li>
+                  <li><a href="#">Join</a></li>
+                </ul>
+              </div>
+
+              <i class="fa-solid fa-bars bars-icon" style="color: #544e39"></i>
+              <i
+                class="fa-solid fa-xmark cancel-icon"
+                style="color: #544e39"
+              ></i>
+            </div>
+          </nav>
+
+          <div class="contact">
+            <div class="contact-box">
+              <div class="contact-info">
+                <p class="contact-title">The Karate Dragon</p>
+                <p class="contact-description">
+                  We’d love to hear from you! Reach out to us via any of the
+                  channels below.
+                </p>
+
+                <ul>
+                  <li><strong>Phone:</strong> +91 59445 58410</li>
+                  <li><strong>Email:</strong> TheKarateDragon@gmail.com</li>
+                  <li>
+                    <strong>Instagram:</strong>
+                    <a href="#" target="_blank">@TheKarateDragon</a>
+                  </li>
+                  <li>
+                    <strong>Facebook:</strong>
+                    <a href="#" target="_blank">facebook.com/TheKarateDragon</a>
+                  </li>
+                  <li>
+                    <strong>Location:</strong> 123, XYZ Road, BSK 3 Bangalore,
+                    Karnataka, IN
+                  </li>
+                </ul>
+
+                <div class="map">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3287.7751955038048!2d112.93270747580415!3d34.50858307298852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35d7c85889b0fcad%3A0xdd6f91c552b67cd1!2sShaolin%20Temple!5e0!3m2!1sen!2sin!4v1759764739963!5m2!1sen!2sin"
+                    width="100%"
+                    height="210"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+
+              <div class="contact-form-box">
+                <p class="form-title">Send a Message</p>
+                <form class="contact-form">
+                  <label for="name">Full Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                  />
+
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+
+                  <label for="subject">Subject</label>
+                  <input
+                    type="text"
+                    id="subject"
+                    placeholder="What's this about?"
+                    required
+                  />
+
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                  ></textarea>
+
+                  <button type="submit">Send Message</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let barIcon = document.querySelector(".bars-icon");
+      let cancelIcon = document.querySelector(".cancel-icon");
+      let options = document.querySelector(".options");
+      let nav = document.querySelector("nav");
+
+      // Add an event listener to the bars icon
+      barIcon.addEventListener("click", () => {
+        options.style.display = "block";
+        barIcon.style.display = "none";
+        nav.style.paddingBottom = "180px";
+        cancelIcon.style.display = "block";
+      });
+
+      cancelIcon.addEventListener("click", () => {
+        options.style.display = "none";
+        barIcon.style.display = "block";
+        nav.style.paddingBottom = "0px";
+        cancelIcon.style.display = "none";
+      });
+    </script>
+  </body>
+</html>
